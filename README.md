@@ -1,15 +1,58 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Mohammad+Hossein+%F0%9F%91%8B" />
-</p>
+<div align="center">
 
-### About me
+<img src="assets/banner.gif" width="100%" alt="MH Abdolazimi, Developer in IT, Extension Maker" />
 
-- Iranian developer, Loves learning and teaching
+<br/><br/>
 
-### Simurgh Extension
+<img src="assets/avatar.gif" width="220" alt="Pixel art avatar with sunglasses" />
 
-A new tab extension
+<br/><br/>
 
-[Download from Chrome Web Store](https://chromewebstore.google.com/detail/fdmgdofanmbmhjbgbfgeefpjgebjcgdm?authuser=0&hl=en)
+<a href="https://x.com/abdolazimidev"><img src="https://img.shields.io/badge/X-abdolazimidev-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://t.me/abdolazimidev"><img src="https://img.shields.io/badge/Telegram-@abdolazimidev-111111?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://t.me/mhstudio_channel"><img src="https://img.shields.io/badge/MH%20Studio-ff8a3d?style=for-the-badge&logo=telegram&logoColor=white" alt="MH Studio" /></a>
+<a href="https://t.me/ThePersian_Hub"><img src="https://img.shields.io/badge/PersianHub-333333?style=for-the-badge&logo=telegram&logoColor=white" alt="PersianHub" /></a>
 
-If you like it, feel free to download and use it ❤️
+<br/><br/>
+
+<img src="assets/road.gif" width="100%" alt="" />
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, Git, GitHub, VS Code" />
+
+<br/><br/>
+
+<a href="https://chromewebstore.google.com/detail/fdmgdofanmbmhjbgbfgeefpjgebjcgdm"><img src="assets/simurgh.gif" width="100%" alt="Simurgh Extension on Chrome Web Store" /></a>
+
+<br/><br/>
+
+<img src="assets/road.gif" width="100%" alt="" />
+
+</div>
+
+<div align="center">
+
+<img src="assets/support.gif" width="100%" alt="Support my work" />
+
+</div>
+
+**BNB Smart Chain / Polygon / Ethereum**
+```
+0xEFF79Cfd9F4c0Ade18387A04A7a4Ef675a6a9b67
+```
+
+**Bitcoin**
+```
+bc1qdtt7mnwzrsg375khu54mzg6cf8xaha6duwhwvw
+```
+
+**TON**
+```
+UQDzQQ0GGKH_SMM6uvwyRtWwvw7w34CYWWTF6S68OuMm9lQv
+```
+
+**Solana**
+```
+4LE85LMm5hoJiE8eBFDqB12MKq2MnW3Vennecmv5rfHj
+```
