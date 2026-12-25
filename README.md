@@ -6,7 +6,7 @@
 
 <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" alt="skills" />
 
-<a href="https://x.com/abdolazimidev"><img src="assets/button0.gif" width="18%" alt="X" /></a> <a href="https://www.youtube.com/@abdolazimidev"><img src="assets/button1.gif" width="18%" alt="YouTube" /></a> <a href="https://t.me/mhstudio_channel"><img src="assets/button2.gif" width="18%" alt="MH Studio" /></a> <a href="https://t.me/abdolazimidev"><img src="assets/button3.gif" width="18%" alt="Message me" /></a> <a href="#support"><img src="assets/button4.gif" width="18%" alt="Support" /></a>
+<a href="https://x.com/abdolazimidev"><img src="assets/button0.gif" width="18%" alt="X" /></a> <a href="https://www.youtube.com/@abdolazimidev"><img src="assets/button1.gif" width="18%" alt="YouTube" /></a> <a href="https://t.me/mhstudio_channel"><img src="assets/button2.gif" width="18%" alt="MH Studio" /></a> <a href="https://t.me/abdolazimidev"><img src="assets/button3.gif" width="18%" alt="Message me" /></a>
 
 </div>
 
